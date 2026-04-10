@@ -1,3 +1,82 @@
-/* You can add global styles to this file, and also import other style files */
-
 @import 'tailwindcss';
+
+@theme {
+  --color-secondary-fixed-dim: #c6c6c7;
+  --color-outline-variant: #584236;
+  --color-secondary: #c6c6c7;
+  --color-on-secondary-fixed-variant: #454747;
+  --color-on-primary-fixed: #321200;
+  --color-surface-container-high: #2a2a2a;
+  --color-on-secondary: #2f3131;
+  --color-on-tertiary: #003259;
+  --color-background: #131313;
+  --color-secondary-fixed: #e2e2e2;
+  --color-primary: #ffb68d;
+  --color-primary-fixed: #ffdbc9;
+  --color-inverse-on-surface: #313030;
+  --color-error-container: #93000a;
+  --color-tertiary-container: #0199ff;
+  --color-tertiary-fixed: #d2e4ff;
+  --color-on-primary: #532200;
+  --color-inverse-surface: #e5e2e1;
+  --color-surface: #131313;
+  --color-on-tertiary-container: #002f54;
+  --color-tertiary: #9fcaff;
+  --color-surface-bright: #3a3939;
+  --color-surface-container: #201f1f;
+  --color-surface-variant: #353534;
+  --color-inverse-primary: #9a4600;
+  --color-on-secondary-fixed: #1a1c1c;
+  --color-on-error: #690005;
+  --color-on-primary-fixed-variant: #763300;
+  --color-primary-fixed-dim: #ffb68d;
+  --color-surface-tint: #ffb68d;
+  --color-on-background: #e5e2e1;
+  --color-surface-dim: #131313;
+  --color-secondary-container: #454747;
+  --color-surface-container-lowest: #0e0e0e;
+  --color-on-surface-variant: #e0c0b0;
+  --color-error: #ffb4ab;
+  --color-tertiary-fixed-dim: #9fcaff;
+  --color-on-secondary-container: #b4b5b5;
+  --color-outline: #a78b7c;
+  --color-surface-container-low: #1c1b1b;
+  --color-on-error-container: #ffdad6;
+  --color-surface-container-highest: #353534;
+  --color-on-tertiary-fixed: #001d36;
+  --color-on-tertiary-fixed-variant: #00497e;
+  --color-on-surface: #e5e2e1;
+  --color-primary-container: #f07000;
+  --color-on-primary-container: #4f2000;
+  --color-brand-orange: #F07000;
+
+  --font-headline: 'Space Grotesk', sans-serif;
+  --font-body: 'Manrope', sans-serif;
+  --font-label: 'Space Grotesk', sans-serif;
+
+  --radius-default: 1rem;
+  --radius-lg: 2rem;
+  --radius-xl: 3rem;
+}
+
+@layer base {
+  body {
+    background-color: #0d0d0d;
+    font-family: 'Manrope', sans-serif;
+    color: #e5e2e1;
+    margin: 0;
+  }
+}
+
+@layer utilities {
+  .kinetic-gradient {
+    background: linear-gradient(135deg, #f07000 0%, #ffb68d 100%);
+  }
+  .glass-header {
+    background: rgba(19, 19, 19, 0.8);
+    backdrop-filter: blur(20px);
+  }
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  }
+}
